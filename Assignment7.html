@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+        }
+        body{
+            font-family:Arial,sans-serif;;
+        }
+        header{
+            display:flex;
+            justify-content: space-between;
+
+        }
+        header h1,nav{
+            margin:25px;
+            
+        }
+        nav{
+            display:flex;
+            gap: 20px;
+        }
+
+        nav a{
+            text-decoration: none;
+            color: black;
+            
+        }
+        #register{
+            font-size: 15px;
+            margin-top: 25px;
+            margin-bottom: 25px;
+            background-color: blue;
+            color:white;
+            border:none;
+            border-radius: 2px;
+            padding:5px;
+            cursor:pointer;
+        }
+        #Welcome{
+            border:2px solid black;
+            display:flex;
+            justify-content: center;
+        }
+        #Welcome p{
+            padding: 25px;
+            font-size: 25px;
+            
+        }
+        #container{
+            display:flex;
+            justify-content: center;
+        }
+        #Events{
+            display:flex;
+            
+
+        }
+        #Event{
+            height: 25vh;
+            width: 15vw;
+            margin: 55px;
+            padding: 25px;
+            border: 2px solid black;
+
+            display:flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+            
+        }
+        @media (min-width: 600px) and (max-width: 900px){
+            #Events{
+                flex-wrap: wrap;
+            }
+        }
+        @media (max-width: 600px){
+            #Events{
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Tech Fest</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Events</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <div id="Welcome">
+            <p>Welcome to Tech Fest |</p>
+            <button id="register">Register Now</button>
+        </div>
+        <div id="container">
+        <div id="Events">
+            <div id="Event">
+                <h2>Event1</h2>
+                <p>Sports</p>
+                <p>Date: 28 November 2026</p>
+                <button id="details">View Details</button>
+            </div>
+            <div id="Event">
+                <h2>Event2</h2>
+                <p>Hackathon</p>
+                <p>Date: 28 November 2026</p>
+                <button id="details">View Details</button>
+            </div>
+            <div id="Event">
+                <h2>Event3</h2>
+                <p>Art and Crafts</p>
+                <p>Date: 28 November 2026</p>
+                <button id="details">View Details</button>
+            </div>
+        </div>
+    </div>
+    </main>
+    
+</body>
+</html>

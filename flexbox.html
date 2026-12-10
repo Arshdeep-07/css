@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        #container{
+            width: 80%;
+            height: 500px;
+            background-color: grey;
+            display: flex;
+            /* flex-direction: column; */
+            /* gap: 10px; */
+            /* flex-wrap: wrap; */
+            /* flex-flow: row wrap ; */
+            /* flex-flow is a shorhand for flex-direction+flex-wrap */
+            /* align-items: center; */
+            /* align-content: center;   */
+            /* align content is for vertical spacing while justify-content is for horizontal spacing */
+            /* space-around gets you space between flex-start and flex-end while space-between gets you space between each rows of flex items */
+            /* space-evenly gets you equal space between flex start ,flex-end and between each row  */
+            /* baseline, */
+            /* justify-content: center; */
+            place-content: center flex-end;
+            
+            /* place-content : align-content  justify-content */
+            row-gap:100px;
+
+        }
+        #container div{
+            width: 100px;
+            height: 100px;
+            /* margin-bottom: 23px; */
+            
+
+        }
+        #box1{
+            background-color: aqua;
+            order: 1;
+            /* flex-grow: 1; */
+            /* it gives the item the remaining space of total width */
+             /* flex-shrink:2; */
+            /* flex-basis: 200px; */ 
+            flex: 2 1 150px;
+            /* it is a shorthand for flex-grow, flex-shrink, and flex-basis */
+            align-self:flex-end;
+        }
+        #box2{
+            background-color: yellow;
+            
+        }
+        #box3{
+            background-color: orange;
+        }
+        #box4{
+            background-color: red;
+            order: -1;
+        }
+        /* #container2{
+            display:inline-flex;
+        } */
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <div id="container">
+        <div id="box1">box1</div>
+        <div id="box2">box2</div>
+        <div id="box3">box3</div>
+        <div id="box4">box4</div>
+    </div>
+    <div id="container2">
+        <div>box1 of container2</div>
+        <div>box2 of container2</div>
+        <div>box3 of container2</div>
+        <div>box4 of container2</div>
+    </div>
+    
+</body>
+</html>
+
+<!-- order,flex-grow,flex-shrink,flex-basis,align-self -->

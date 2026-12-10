@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family:Arial, Helvetica, sans-serif;
+        }
+        .card{
+            
+            height: 400px;
+            display:flex;
+            border: 2px solid black; 
+            border-radius:9px;
+            justify-content:space-around;
+            transition:all 600ms ease;
+        }
+        .card:hover{
+            background-color: lightgray;
+            
+        }
+        #text_part{
+            margin-right: 100px;
+        }
+        #headphone_icon img{
+            height: 200px;
+            transition: all 500ms ease;
+        }
+        button{
+            background-color: blue;
+        color: white;
+        border: none;
+        padding: 20px 35px;
+        border-radius: 6px;
+        cursor: pointer;
+        margin-top: 30px;
+
+        }
+
+        p{
+            margin-top:150px;
+            margin-left: 150px;
+            font-size:large
+            
+        }
+        #headphone_icon img:hover {
+            height:225px; 
+            
+        }
+        h1::before{
+            content:"Sale!  ";
+            color:white;
+            background-color:red;
+        }
+        h1::after{
+            content:"  Customer's favorite";
+            color:green;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div id="text_part">
+        <h1>  Boat headphones  </h1>
+        
+        <p> price:$400 </p>
+        
+        </div>
+        <div id="headphone_icon">
+        <img src="Headphone.jpg">
+         <button>Add to Cart</button>   
+
+    </div>
+    </div>
+</body>
+</html>

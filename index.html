@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning CSS</title>
+    <style>
+        *{
+            font-size: medium;
+        }
+        h1{
+            color:blanchedalmond;
+            background-color: blue;
+        }
+        #purple{
+            background-color: pink;
+            color:purple;
+        }
+        .styling{
+            background-color: blue;
+            color:aliceblue;
+        }
+        #heading{
+            background-color: green;
+            
+        }
+        h1,h2,h3{
+            border:2px solid red;
+        }
+        #box1 div p{
+            color:darkgoldenrod;
+        }
+        /* (1,0,2) */
+        #box1>p{
+            color:red; 
+        }
+        /* (1,0,1) */
+        #heading+p{
+            border:5px solid purple;
+
+        }
+        #heading~p{
+            border:5px solid green;
+            border-radius:10px;
+        }
+        input[type="password"]{
+            border:2px solid red;
+        }
+        
+    </style>
+    <!-- <link rel="stylesheet"
+     href="style.css" type="text/css" > -->
+</head>
+<body>
+    <h1 id="heading" class="styling"> Begginer Friendly Tutorial of CSS</h1>
+    <a href="www.google.com">Click Here</a>
+    <p id="purple">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quaerat odio, numquam dolor et nesciunt illum iure accusantium sed voluptate recusandae magnam consectetur, tenetur nisi magni corrupti quae illo similique,</p>
+    <input type="email" placeholder="Enter email">
+    <input type="password" placeholder="Enter password">
+    <p class="styling"> esse commodi? Dolore sequi facere sit doloremque qui illum sed temporibus dolores quisquam. Qui perferendis possimus beatae velit et, laborum officia voluptatum molestiae! Molestiae, fugiat magnam officia tenetur quis, fugit ad libero modi nemo deserunt tempore magni quibusdam veniam! Sit, dolores laborum. Impedit neque pariatur commodi incidunt illo cumque veritatis corporis, mollitia</p> 
+    <p>praesentium natus quam! Tempora voluptatem eveniet ducimus accusamus? Reprehenderit fugit dicta eveniet culpa minus laudantium, fugiat maiores architecto soluta!</p>
+    <div id="box1">
+        <h2>Courses</h2>
+        <p>This is paragraph1 of Box1</p>
+        <div>
+            <p>A Grandchild of box1</p>
+            <div>
+                <p>A Great Granchild of box1</p>
+            </div>
+        </div>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JS</li>
+        </ul>
+
+    </div>
+    <div id="Box2">
+        <h2>Maths</h2>
+        <p>A paragraph of mathematics</p>
+        
+    </div>
+</body>
+</html>

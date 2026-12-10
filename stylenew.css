@@ -1,0 +1,31 @@
+body{
+    background-color:#22083c;
+    background:conic-gradient(blue ,red ,green,yellow,black)
+}
+h1{
+   font-size:52px;
+   font-style:oblique;
+   font-weight:600;
+   color:white;
+   text-align:center;
+   text-transform:uppercase;
+   text-decoration:underline;
+   text-decoration-color:aqua;
+   text-decoration-style:wavy;
+   letter-spacing:3px;
+   text-shadow:5px 10px 5px blue;
+   
+}
+p{
+    color:white;
+    text-align:justify;
+    text-transform:capitalize;
+    line-height:20px;
+    
+}
+a{
+    text-decoration:none;
+    color:yellow;
+    word-spacing:40px;
+    letter-spacing:5px;
+}

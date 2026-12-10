@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        @media (max-width: 600px){
+            h1{
+                color: aqua;
+            }
+        }
+        /* @media(min-width: 1000px){
+            h1{
+                color: red;
+            } */
+            /* operators: and, or, not (, refers to "or" operator)*/
+            /* mediatypes=screen, print,speech */
+        /* } */
+        /* @media not print{
+            h1{
+                color: cyan;
+            }
+        } */
+        /*  */
+        /* @media  (min-width: 600px) and (max-width: 10000px){
+            h1{
+                color: red;
+            }
+        } */
+         @media (min-width: 1000px) , (max-width: 600px){
+            h1{
+                color: red;
+            }
+        }
+        /* all is a  media type to apply the functions to all mediatypes */
+        @media (orientation:landscape){
+            body{
+                background-color: grey;
+            }
+        }
+        @media (orientation:portrait){
+            body{
+                background-color: lightblue;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Media Queries </h1>
+</body>
+</html>
